@@ -1,0 +1,11 @@
+RAWONIX KURULUM KILAVUZU
+
+Öncelikle bilgisayarınızda Python 3 kurulu olmalıdır. Kurulum sırasında “Add Python to PATH” seçeneğini işaretleyin.
+
+Ardından exe_olustur.bat dosyasına çift tıklayın. Gerekli kurulumları otomatik olarak yapıp uygulamanın EXE dosyasını oluşturacaktır.
+
+İşlem tamamlandıktan sonra dist klasörünün dışındaki dosyaları silebilirsiniz. Uygulamayı başlatmak için dist klasöründeki Rawonix.exe dosyasına çift tıklayın.
+
+Sorunuz olursa Discord’da rawonz_exe kullanıcı adıyla, forum üzerinden veya Siberdeyiz’de “RawonzExE” diye aratarak bana ulaşabilirsiniz.
+
+İyi kullanımlar!
