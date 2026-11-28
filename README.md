@@ -11,8 +11,9 @@ Setup
 2. Extract the archive and double-click exe_olustur.bat. It will install the required packages and build the app.
 3. When it finishes, open dist and run Rawonix.exe.
 Archive password: rawonz001
-GitHub: [(https://github.com/Rawonz/Rawonix-1.1)]
 
+
+GitHub: [(https://github.com/Rawonz/Rawonix-1.1)]
 
 VirusTotal: [(https://www.virustotal.com/gui/file/20fefa18fb749eb6a6a9376d69f56e8270c69949a7947d0ce4c3450ef8ef5dce?nocache=1)]
 
