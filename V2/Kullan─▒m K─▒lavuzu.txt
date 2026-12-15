@@ -1,0 +1,26 @@
+RAWONIX KURULUM KILAVUZU
+
+Öncelikle bilgisayarınızda Python 3 kurulu olmalıdır. Kurulum sırasında “Add Python to PATH” seçeneğini işaretleyin.
+
+Ardından exe_olustur.bat dosyasına çift tıklayın. Gerekli kurulumları otomatik olarak yapıp uygulamanın EXE dosyasını oluşturacaktır.
+
+İşlem tamamlandıktan sonra dist klasörünün dışındaki dosyaları silebilirsiniz. Uygulamayı başlatmak için dist klasöründeki Rawonix.exe dosyasına çift tıklayın.
+
+Sorunuz olursa Discord’da rawonz_exe kullanıcı adıyla, forum üzerinden veya Siberdeyiz’de “RawonzExE” diye aratarak bana ulaşabilirsiniz.
+
+İyi kullanımlar!
+
+
+KORUMA SEKMESİ
+1) Soldan "Koruma"yı açın. Hızlı Tarama kritik yerleri, Derin Tarama kullanıcı profilini ve programları, Genel Tarama tüm sürücüleri tarar. "Klasör Tara" seçtiğiniz klasörü tarar.
+2) "Sistem yükü": Düşük (önerilen) bilgisayarı yormaz, Hızlı daha çabuk bitirir.
+3) Sonuçta bir satıra tıklayın; gerekçeler altta görünür. Karantinaya Al dosyayı silmez, Yedekler sekmesine taşır; oradan geri yükleyebilirsiniz.
+4) Yanlış alarm ise "Güvenli Say". Emin olmak için "Defender ile Doğrula".
+5) "Sürekli izleme" açıkken uygulama arka planda ~15 sn'de bir kontrol yapar. Pencereyi X ile kapatınca tepsiye (gizli simgeler) küçülür ve bildirim gösterir. Tamamen kapatmak için tepsideki simgeye sağ tık > Çıkış.
+6) "Windows ile birlikte başlat" bilgisayar açılınca uygulamayı tepside başlatır.
+Not: Windows Defender'ın yerine geçmez.
+
+YENİ (2.0)
+- Soldaki menü gruplara ayrıldı. Disk Analizi tek girişte; alt sekmeler (Özet, Gezgin, Harita, Türler, En Büyük, Arama, Kopyalar) üstte.
+- Hız Testi: "Testi Başlat" ile ping, indirme ve yükleme ölçülür. Test veri harcar; kotalı hatta dikkat edin.
+- Yanlış alarm gördüğünüzde: Tehdit Tarayıcı > bulguyu seçin > "Bulguyu Kopyala" ve gerekçeyi bize iletin; "Güvenli Say" ile de tekrar raporlanmasını engelleyebilirsiniz.
